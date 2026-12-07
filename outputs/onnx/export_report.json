@@ -1,0 +1,26 @@
+{
+    "architecture": "U-Net + ResNet34",
+    "input_size": [
+        3,
+        256,
+        256
+    ],
+    "num_classes": 4,
+    "opset_version": 17,
+    "pytorch_version": "2.7.1+cu128",
+    "onnx_version": "1.23.2",
+    "onnxruntime_version": "1.22.0",
+    "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+    ],
+    "checkpoint_size_mb": 279.942759513855,
+    "onnx_size_mb": 93.21793270111084,
+    "file_size_reduction_percent": 66.70107386846085,
+    "validation": {
+        "max_absolute_error": 0.01287148892879486,
+        "mean_absolute_error": 0.0020153140649199486,
+        "mask_agreement_percent": 99.84283447265625,
+        "numerical_match": false
+    }
+}

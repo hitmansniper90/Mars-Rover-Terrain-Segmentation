@@ -1,0 +1,66 @@
+
+# ============================================================
+# MARS TERRAIN AI - Git Ignore
+# ============================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dataset
+data/raw/
+data/processed/
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.onnx
+*.engine
+*.safetensors
+*.ckpt
+
+# Temporary experiments
+outputs/smoke_test/
+outputs/review/
+
+# Large generated dataset reports
+outputs/audit/image_hashes.csv
+outputs/statistics/valid_samples.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.log
+*.tmp
+*.bak

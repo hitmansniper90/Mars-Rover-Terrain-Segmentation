@@ -1,0 +1,88 @@
+{
+    "partitions": {
+        "train": {
+            "images": 12810,
+            "unique_names": 12810,
+            "duplicate_names": 0,
+            "unique_groups": 1198
+        },
+        "val": {
+            "images": 3091,
+            "unique_names": 3091,
+            "duplicate_names": 0,
+            "unique_groups": 300
+        },
+        "test": {
+            "images": 322,
+            "unique_names": 322,
+            "duplicate_names": 0,
+            "unique_groups": 89
+        }
+    },
+    "overlaps": {
+        "train_vs_val": {
+            "common_names": 0,
+            "common_groups": 0,
+            "common_name_list": [],
+            "common_group_list": [],
+            "affected_images_a": 0,
+            "affected_images_b": 0
+        },
+        "train_vs_test": {
+            "common_names": 0,
+            "common_groups": 30,
+            "common_name_list": [],
+            "common_group_list": [
+                "F0240000",
+                "F0250312",
+                "F0380000",
+                "F0391396",
+                "F0391552",
+                "F0503076",
+                "F0511298",
+                "F0511430",
+                "F0520004",
+                "F0521162",
+                "F0581002",
+                "F0581248",
+                "F0611140",
+                "F0612232",
+                "F0613076",
+                "F0630766",
+                "F0641980",
+                "F0642088",
+                "F0651174",
+                "F0660000",
+                "F0660952",
+                "F0661112",
+                "F0671016",
+                "F0672884",
+                "F0681232",
+                "F0681626",
+                "F0691768",
+                "F0691858",
+                "F0732676",
+                "F0732958"
+            ],
+            "affected_images_a": 351,
+            "affected_images_b": 139
+        },
+        "val_vs_test": {
+            "common_names": 0,
+            "common_groups": 8,
+            "common_name_list": [],
+            "common_group_list": [
+                "F0051662",
+                "F0491876",
+                "F0600888",
+                "F0630346",
+                "F0651642",
+                "F0670216",
+                "F0670650",
+                "F0760274"
+            ],
+            "affected_images_a": 109,
+            "affected_images_b": 32
+        }
+    }
+}

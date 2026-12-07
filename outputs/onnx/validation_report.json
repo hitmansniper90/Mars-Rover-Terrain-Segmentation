@@ -1,0 +1,555 @@
+{
+    "reference": "PyTorch CPU FP32",
+    "seed": 42,
+    "summary": {
+        "pytorch_cuda_fp32": {
+            "images": 20,
+            "max_absolute_error": 0.000331878662109375,
+            "mean_absolute_error": 2.751966798086869e-06,
+            "mean_mask_agreement": 99.99992370605469,
+            "minimum_mask_agreement": 99.99847412109375,
+            "total_different_pixels": 1,
+            "allclose_passed_images": 20
+        },
+        "onnx_cuda_tf32": {
+            "images": 20,
+            "max_absolute_error": 0.051364898681640625,
+            "mean_absolute_error": 0.0004807474906556308,
+            "mean_mask_agreement": 99.99618530273438,
+            "minimum_mask_agreement": 99.98321533203125,
+            "total_different_pixels": 50,
+            "allclose_passed_images": 0
+        },
+        "onnx_cuda_fp32": {
+            "images": 20,
+            "max_absolute_error": 0.0002899169921875,
+            "mean_absolute_error": 2.7475335343751795e-06,
+            "mean_mask_agreement": 100.0,
+            "minimum_mask_agreement": 100.0,
+            "total_different_pixels": 0,
+            "allclose_passed_images": 20
+        }
+    },
+    "per_image": [
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_560302217EDR_F0660952NCAM00320M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 5.412101745605469e-05,
+                    "mean_error": 2.4357968868571334e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.011572122573852539,
+                    "mean_error": 0.0004198370152153075,
+                    "mask_agreement": 99.99847412109375,
+                    "different_pixels": 1,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 6.443262100219727e-05,
+                    "mean_error": 2.4143857899616705e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_550099750EDR_F0632672NCAM00283M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 0.000331878662109375,
+                    "mean_error": 4.649028142011957e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.009926795959472656,
+                    "mean_error": 0.00043162371730431914,
+                    "mask_agreement": 99.993896484375,
+                    "different_pixels": 4,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 0.0002498626708984375,
+                    "mean_error": 4.09672884416068e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_443832912EDR_F0251296NCAM00295M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 5.7220458984375e-05,
+                    "mean_error": 2.4203538941947045e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.012636184692382812,
+                    "mean_error": 0.00043724384158849716,
+                    "mask_agreement": 99.99542236328125,
+                    "different_pixels": 3,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 4.1961669921875e-05,
+                    "mean_error": 2.635477585499757e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NRA_594756041EDR_F0730550NCAM00282M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 4.6253204345703125e-05,
+                    "mean_error": 5.495079676620662e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.016056060791015625,
+                    "mean_error": 0.0005459271487779915,
+                    "mask_agreement": 99.99542236328125,
+                    "different_pixels": 3,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 0.0001010894775390625,
+                    "mean_error": 6.188465704326518e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_575767552EDR_F0690714NCAM00320M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 3.0517578125e-05,
+                    "mean_error": 2.407993633823935e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.01155388355255127,
+                    "mean_error": 0.0005020460812374949,
+                    "mask_agreement": 99.99847412109375,
+                    "different_pixels": 1,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 6.008148193359375e-05,
+                    "mean_error": 2.619417955429526e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_558096761EDR_F0653308NCAM00250M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 6.4849853515625e-05,
+                    "mean_error": 2.5709282454045024e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.020669221878051758,
+                    "mean_error": 0.00045238283928483725,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 8.249282836914062e-05,
+                    "mean_error": 2.2340636860462837e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_428652793EDR_F0110276NCAM00385M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 2.288818359375e-05,
+                    "mean_error": 1.5816076484043151e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.009080052375793457,
+                    "mean_error": 0.00034260284155607224,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 2.658367156982422e-05,
+                    "mean_error": 1.6883032003534026e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_417300762EDR_F0060000NCAM12754M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 2.002716064453125e-05,
+                    "mean_error": 2.2724091195414076e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.00411534309387207,
+                    "mean_error": 0.00038722914177924395,
+                    "mask_agreement": 99.99237060546875,
+                    "different_pixels": 5,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 1.7404556274414062e-05,
+                    "mean_error": 1.796419155652984e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_539984627EDR_F0610156NCAM00353M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 5.0455331802368164e-05,
+                    "mean_error": 1.9778592559305253e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.022508814930915833,
+                    "mean_error": 0.00043603411177173257,
+                    "mask_agreement": 99.993896484375,
+                    "different_pixels": 4,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 2.092123031616211e-05,
+                    "mean_error": 1.5142768461373635e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_511486148EDR_F0531990NCAM00354M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 3.6835670471191406e-05,
+                    "mean_error": 1.7871334421215579e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.015263557434082031,
+                    "mean_error": 0.0004220121481921524,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 2.6226043701171875e-05,
+                    "mean_error": 1.5857824564591283e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_493380815EDR_F0491216NCAM07753M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 9.1552734375e-05,
+                    "mean_error": 4.333267497713678e-06,
+                    "mask_agreement": 99.99847412109375,
+                    "different_pixels": 1,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.051364898681640625,
+                    "mean_error": 0.0009476757841184735,
+                    "mask_agreement": 99.98321533203125,
+                    "different_pixels": 11,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 0.0002899169921875,
+                    "mean_error": 5.5441637414332945e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLA_603465121EDR_F0740504NCAM00385M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 1.33514404296875e-05,
+                    "mean_error": 1.372257088405604e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.0028040409088134766,
+                    "mean_error": 0.0002672297996468842,
+                    "mask_agreement": 99.9969482421875,
+                    "different_pixels": 2,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 1.239776611328125e-05,
+                    "mean_error": 1.3947044408268994e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_496223968EDR_F0500592NCAM00284M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 6.103515625e-05,
+                    "mean_error": 4.1854036680888385e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.011952400207519531,
+                    "mean_error": 0.0008386119734495878,
+                    "mask_agreement": 99.98931884765625,
+                    "different_pixels": 7,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 9.72747802734375e-05,
+                    "mean_error": 5.843106919201091e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_578689926EDR_F0701000NCAM00253M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 0.0003249645233154297,
+                    "mean_error": 4.707516382040922e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.022233009338378906,
+                    "mean_error": 0.0006544269854202867,
+                    "mask_agreement": 99.99542236328125,
+                    "different_pixels": 3,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 6.67572021484375e-05,
+                    "mean_error": 2.7531787054613233e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_421371781EDR_F0060000NCAM05794M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 3.6716461181640625e-05,
+                    "mean_error": 2.1403409391496098e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.01827239990234375,
+                    "mean_error": 0.0006567715900018811,
+                    "mask_agreement": 99.9969482421875,
+                    "different_pixels": 2,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 5.1975250244140625e-05,
+                    "mean_error": 2.4458806819893653e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_552667818EDR_F0641980NCAM00207M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 2.5272369384765625e-05,
+                    "mean_error": 2.0558286450977903e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.00408935546875,
+                    "mean_error": 0.0003326860605739057,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 1.71661376953125e-05,
+                    "mean_error": 1.8480665175957256e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_563595347EDR_F0662414NCAM00297M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 2.86102294921875e-05,
+                    "mean_error": 2.107764203174156e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.005344390869140625,
+                    "mean_error": 0.0003538858436513692,
+                    "mask_agreement": 99.99542236328125,
+                    "different_pixels": 3,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 2.86102294921875e-05,
+                    "mean_error": 2.141471213690238e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_494614839EDR_F0492236NCAM00385M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 1.3828277587890625e-05,
+                    "mean_error": 1.7991360437008552e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.0023565292358398438,
+                    "mean_error": 0.00029196758987382054,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 1.239776611328125e-05,
+                    "mean_error": 1.59320370585192e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_546993527EDR_F0623050NCAM07753M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 3.62396240234375e-05,
+                    "mean_error": 2.39306041294185e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.007051706314086914,
+                    "mean_error": 0.00041266391053795815,
+                    "mask_agreement": 99.99847412109375,
+                    "different_pixels": 1,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 3.2901763916015625e-05,
+                    "mean_error": 2.0863885765720624e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        },
+        {
+            "image": "data\\raw\\ai4mars-dataset-merged-0.6\\msl\\ncam\\images\\edr\\NLB_513701086EDR_F0540064NCAM00365M1.JPG",
+            "comparisons": {
+                "pytorch_cuda_fp32": {
+                    "max_error": 8.058547973632812e-05,
+                    "mean_error": 2.3465711365133757e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                },
+                "onnx_cuda_tf32": {
+                    "max_error": 0.013604164123535156,
+                    "mean_error": 0.00048209138913080096,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": false
+                },
+                "onnx_cuda_fp32": {
+                    "max_error": 9.5367431640625e-05,
+                    "mean_error": 2.527184960854356e-06,
+                    "mask_agreement": 100.0,
+                    "different_pixels": 0,
+                    "allclose": true
+                }
+            }
+        }
+    ]
+}

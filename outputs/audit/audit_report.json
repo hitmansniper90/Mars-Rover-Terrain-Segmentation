@@ -1,0 +1,302 @@
+{
+    "partition_audit": {
+        "partitions": {
+            "train": {
+                "images": 12810,
+                "unique_names": 12810,
+                "duplicate_names": 0,
+                "unique_groups": 1198
+            },
+            "val": {
+                "images": 3091,
+                "unique_names": 3091,
+                "duplicate_names": 0,
+                "unique_groups": 300
+            },
+            "test": {
+                "images": 322,
+                "unique_names": 322,
+                "duplicate_names": 0,
+                "unique_groups": 89
+            }
+        },
+        "overlaps": {
+            "train_vs_val": {
+                "common_names": 0,
+                "common_groups": 0,
+                "common_name_list": [],
+                "common_group_list": [],
+                "affected_images_a": 0,
+                "affected_images_b": 0
+            },
+            "train_vs_test": {
+                "common_names": 0,
+                "common_groups": 30,
+                "common_name_list": [],
+                "common_group_list": [
+                    "F0240000",
+                    "F0250312",
+                    "F0380000",
+                    "F0391396",
+                    "F0391552",
+                    "F0503076",
+                    "F0511298",
+                    "F0511430",
+                    "F0520004",
+                    "F0521162",
+                    "F0581002",
+                    "F0581248",
+                    "F0611140",
+                    "F0612232",
+                    "F0613076",
+                    "F0630766",
+                    "F0641980",
+                    "F0642088",
+                    "F0651174",
+                    "F0660000",
+                    "F0660952",
+                    "F0661112",
+                    "F0671016",
+                    "F0672884",
+                    "F0681232",
+                    "F0681626",
+                    "F0691768",
+                    "F0691858",
+                    "F0732676",
+                    "F0732958"
+                ],
+                "affected_images_a": 351,
+                "affected_images_b": 139
+            },
+            "val_vs_test": {
+                "common_names": 0,
+                "common_groups": 8,
+                "common_name_list": [],
+                "common_group_list": [
+                    "F0051662",
+                    "F0491876",
+                    "F0600888",
+                    "F0630346",
+                    "F0651642",
+                    "F0670216",
+                    "F0670650",
+                    "F0760274"
+                ],
+                "affected_images_a": 109,
+                "affected_images_b": 32
+            }
+        }
+    },
+    "duplicate_audit": {
+        "identical_file_pairs": 1,
+        "identical_pixel_pairs": 1,
+        "near_duplicate_pairs": 458,
+        "phash_threshold": 5,
+        "file_duplicates_by_split": {
+            "train_vs_val": {
+                "pairs": 1,
+                "affected_images_a": 1,
+                "affected_images_b": 1
+            },
+            "train_vs_test": {
+                "pairs": 0,
+                "affected_images_a": 0,
+                "affected_images_b": 0
+            },
+            "val_vs_test": {
+                "pairs": 0,
+                "affected_images_a": 0,
+                "affected_images_b": 0
+            }
+        },
+        "pixel_duplicates_by_split": {
+            "train_vs_val": {
+                "pairs": 1,
+                "affected_images_a": 1,
+                "affected_images_b": 1
+            },
+            "train_vs_test": {
+                "pairs": 0,
+                "affected_images_a": 0,
+                "affected_images_b": 0
+            },
+            "val_vs_test": {
+                "pairs": 0,
+                "affected_images_a": 0,
+                "affected_images_b": 0
+            }
+        },
+        "near_duplicates_by_split": {
+            "train_vs_val": {
+                "pairs": 392,
+                "affected_images_a": 151,
+                "affected_images_b": 91
+            },
+            "train_vs_test": {
+                "pairs": 51,
+                "affected_images_a": 48,
+                "affected_images_b": 14
+            },
+            "val_vs_test": {
+                "pairs": 15,
+                "affected_images_a": 14,
+                "affected_images_b": 5
+            }
+        }
+    },
+    "mask_audit": {
+        "train": {
+            "masks": 12810,
+            "invalid_masks": 0,
+            "invalid_mask_details": [],
+            "empty_masks": 0,
+            "labeled_pixels": 7527867002,
+            "ignored_pixels": 5904391558,
+            "annotation_ratio_percent": 56.04319607439123,
+            "class_distribution": {
+                "Soil": {
+                    "pixels": 2819060818,
+                    "percentage": 37.44833453156164
+                },
+                "Bedrock": {
+                    "pixels": 3718603949,
+                    "percentage": 49.397843346754705
+                },
+                "Sand": {
+                    "pixels": 921792244,
+                    "percentage": 12.245065484752836
+                },
+                "Big Rock": {
+                    "pixels": 68409991,
+                    "percentage": 0.9087566369308181
+                }
+            }
+        },
+        "val": {
+            "masks": 3091,
+            "invalid_masks": 0,
+            "invalid_mask_details": [],
+            "empty_masks": 0,
+            "labeled_pixels": 1830596420,
+            "ignored_pixels": 1410551996,
+            "annotation_ratio_percent": 56.47987025102648,
+            "class_distribution": {
+                "Soil": {
+                    "pixels": 666075023,
+                    "percentage": 36.38568368881656
+                },
+                "Bedrock": {
+                    "pixels": 942251219,
+                    "percentage": 51.47236216052471
+                },
+                "Sand": {
+                    "pixels": 204454569,
+                    "percentage": 11.168740786677601
+                },
+                "Big Rock": {
+                    "pixels": 17815609,
+                    "percentage": 0.9732133639811226
+                }
+            }
+        },
+        "masked-gold-min1-100agree": {
+            "masks": 322,
+            "invalid_masks": 0,
+            "invalid_mask_details": [],
+            "empty_masks": 0,
+            "labeled_pixels": 194268687,
+            "ignored_pixels": 143372785,
+            "annotation_ratio_percent": 57.53697430865365,
+            "class_distribution": {
+                "Soil": {
+                    "pixels": 89096149,
+                    "percentage": 45.862331380249664
+                },
+                "Bedrock": {
+                    "pixels": 60015953,
+                    "percentage": 30.893271544065154
+                },
+                "Sand": {
+                    "pixels": 44774352,
+                    "percentage": 23.047642258476788
+                },
+                "Big Rock": {
+                    "pixels": 382233,
+                    "percentage": 0.1967548172083955
+                }
+            }
+        },
+        "masked-gold-min2-100agree": {
+            "masks": 322,
+            "invalid_masks": 0,
+            "invalid_mask_details": [],
+            "empty_masks": 1,
+            "labeled_pixels": 163429583,
+            "ignored_pixels": 174211889,
+            "annotation_ratio_percent": 48.40329063605078,
+            "class_distribution": {
+                "Soil": {
+                    "pixels": 80244892,
+                    "percentage": 49.10059153733507
+                },
+                "Bedrock": {
+                    "pixels": 44722418,
+                    "percentage": 27.364946528683245
+                },
+                "Sand": {
+                    "pixels": 38332616,
+                    "percentage": 23.45512684811782
+                },
+                "Big Rock": {
+                    "pixels": 129657,
+                    "percentage": 0.07933508586386101
+                }
+            }
+        },
+        "masked-gold-min3-100agree": {
+            "masks": 322,
+            "invalid_masks": 0,
+            "invalid_mask_details": [],
+            "empty_masks": 35,
+            "labeled_pixels": 116979561,
+            "ignored_pixels": 220661911,
+            "annotation_ratio_percent": 34.64608784788143,
+            "class_distribution": {
+                "Soil": {
+                    "pixels": 60069019,
+                    "percentage": 51.35001233249627
+                },
+                "Bedrock": {
+                    "pixels": 26192939,
+                    "percentage": 22.39103889268314
+                },
+                "Sand": {
+                    "pixels": 30639905,
+                    "percentage": 26.19252862472274
+                },
+                "Big Rock": {
+                    "pixels": 77698,
+                    "percentage": 0.06642015009784487
+                }
+            }
+        }
+    },
+    "leakage_assessment": {
+        "status": "EXACT_OVERLAP_DETECTED",
+        "common_names": 0,
+        "common_groups": 38,
+        "duplicate_names_within_splits": 0,
+        "identical_file_pairs": 1,
+        "identical_pixel_pairs": 1,
+        "near_duplicate_pairs": 458,
+        "invalid_masks": 0,
+        "recommendation": "Examiner les doublons exacts, corriger les partitions et reevaluer le modele. Un nouvel entrainement peut etre necessaire.",
+        "limitations": [
+            "Les groupes F sont des identifiants approximatifs.",
+            "Le pHash ne prouve pas une fuite de donnees.",
+            "Des scenes similaires peuvent echapper au pHash.",
+            "L'independance geographique n'est pas demontree."
+        ]
+    },
+    "elapsed_seconds": 505.28914390003774
+}

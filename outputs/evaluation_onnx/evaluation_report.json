@@ -1,0 +1,1069 @@
+{
+    "project": "Mars Terrain AI",
+    "dataset": "NASA JPL AI4Mars",
+    "architecture": "U-Net ResNet34",
+    "image_size": 256,
+    "num_classes": 4,
+    "ignore_index": 255,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "pytorch_version": "2.7.1+cu128",
+    "onnxruntime_version": "1.22.0",
+    "test_images": 322,
+    "test_sets": [
+        "masked-gold-min1-100agree",
+        "masked-gold-min2-100agree",
+        "masked-gold-min3-100agree"
+    ],
+    "warmup_runs": 20,
+    "timing_scope": "Batch 1 inference including input/output transfers and synchronization, excluding preprocessing and metric computation.",
+    "dataset_limitations": [
+        "Original dataset partitions retained.",
+        "One exact duplicate between train and validation.",
+        "38 acquisition group overlaps with official test.",
+        "458 perceptual similarity candidate pairs.",
+        "Geographic independence is not established.",
+        "Official test results were previously inspected."
+    ],
+    "results": {
+        "PyTorch_FP32": {
+            "engine": "PyTorch_FP32",
+            "test_sets": {
+                "masked-gold-min1-100agree": {
+                    "pixel_accuracy": 0.9245228624350728,
+                    "mean_iou": 0.6781475922981246,
+                    "mean_dice": 0.7518655855427159,
+                    "mean_precision": 0.735415734442603,
+                    "mean_recall": 0.8264086204303378,
+                    "labeled_pixels": 12143982,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9104260080119551,
+                            "dice": 0.9531130796940636,
+                            "precision": 0.968073940581768,
+                            "recall": 0.9386075991411481,
+                            "support": 5569761,
+                            "true_positive": 5227820,
+                            "false_positive": 172408,
+                            "false_negative": 341941
+                        },
+                        "Bedrock": {
+                            "iou": 0.8080323512058122,
+                            "dice": 0.8938251029268581,
+                            "precision": 0.8571069260560253,
+                            "recall": 0.9338300740499448,
+                            "support": 3751387,
+                            "true_positive": 3503158,
+                            "false_positive": 584031,
+                            "false_negative": 248229
+                        },
+                        "Sand": {
+                            "iou": 0.8607605510584506,
+                            "dice": 0.9251706788053163,
+                            "precision": 0.9664705848013528,
+                            "recall": 0.8872558336953787,
+                            "support": 2798912,
+                            "true_positive": 2483351,
+                            "false_positive": 86154,
+                            "false_negative": 315561
+                        },
+                        "Big Rock": {
+                            "iou": 0.1333714589162803,
+                            "dice": 0.23535348074462525,
+                            "precision": 0.1500114863312658,
+                            "recall": 0.54594097483488,
+                            "support": 23922,
+                            "true_positive": 13060,
+                            "false_positive": 74000,
+                            "false_negative": 10862
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            5227820,
+                            285136,
+                            55223,
+                            1582
+                        ],
+                        [
+                            151398,
+                            3503158,
+                            30088,
+                            66743
+                        ],
+                        [
+                            17685,
+                            292201,
+                            2483351,
+                            5675
+                        ],
+                        [
+                            3325,
+                            6694,
+                            843,
+                            13060
+                        ]
+                    ],
+                    "empty_masks": 0,
+                    "images": 322,
+                    "evaluated_images": 322,
+                    "annotation_ratio": 0.5754734773813568
+                },
+                "masked-gold-min2-100agree": {
+                    "pixel_accuracy": 0.9622122766217092,
+                    "mean_iou": 0.7271743643869023,
+                    "mean_dice": 0.7796453986551931,
+                    "mean_precision": 0.7569296815257628,
+                    "mean_recall": 0.9335973973499878,
+                    "labeled_pixels": 10214455,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9578299343189506,
+                            "dice": 0.9784608126876359,
+                            "precision": 0.9818305665094696,
+                            "recall": 0.9751141105043073,
+                            "support": 5015533,
+                            "true_positive": 4890717,
+                            "false_positive": 90506,
+                            "false_negative": 124816
+                        },
+                        "Bedrock": {
+                            "iou": 0.885201307759053,
+                            "dice": 0.9391053402262867,
+                            "precision": 0.9267887185734577,
+                            "recall": 0.9517537361769861,
+                            "support": 2794434,
+                            "true_positive": 2659613,
+                            "false_positive": 210095,
+                            "false_negative": 134821
+                        },
+                        "Sand": {
+                            "iou": 0.9316078957698655,
+                            "dice": 0.9645931742255195,
+                            "precision": 0.9820444025502604,
+                            "recall": 0.9477513440024503,
+                            "support": 2396387,
+                            "true_positive": 2271179,
+                            "false_positive": 41526,
+                            "false_negative": 125208
+                        },
+                        "Big Rock": {
+                            "iou": 0.13405831969974016,
+                            "dice": 0.2364222674813306,
+                            "precision": 0.13705503846986364,
+                            "recall": 0.8597703987162079,
+                            "support": 8101,
+                            "true_positive": 6965,
+                            "false_positive": 43854,
+                            "false_negative": 1136
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            4890717,
+                            94418,
+                            30093,
+                            305
+                        ],
+                        [
+                            81429,
+                            2659613,
+                            11242,
+                            42150
+                        ],
+                        [
+                            8800,
+                            115009,
+                            2271179,
+                            1399
+                        ],
+                        [
+                            277,
+                            668,
+                            191,
+                            6965
+                        ]
+                    ],
+                    "empty_masks": 1,
+                    "images": 322,
+                    "evaluated_images": 321,
+                    "annotation_ratio": 0.4840379324018585
+                },
+                "masked-gold-min3-100agree": {
+                    "pixel_accuracy": 0.9826549227407126,
+                    "mean_iou": 0.8254021943869896,
+                    "mean_dice": 0.882416771513749,
+                    "mean_precision": 0.8394107674016971,
+                    "mean_recall": 0.9853661576979188,
+                    "labeled_pixels": 7311354,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9800220175654532,
+                            "dice": 0.9899102220796964,
+                            "precision": 0.9912944511309733,
+                            "recall": 0.9885298534720951,
+                            "support": 3753483,
+                            "true_positive": 3710430,
+                            "false_positive": 32585,
+                            "false_negative": 43053
+                        },
+                        "Bedrock": {
+                            "iou": 0.9390863033572431,
+                            "dice": 0.9685863921903353,
+                            "precision": 0.96030682478614,
+                            "recall": 0.9770099706737703,
+                            "support": 1637101,
+                            "true_positive": 1599464,
+                            "false_positive": 66112,
+                            "false_negative": 37637
+                        },
+                        "Sand": {
+                            "iou": 0.9651749152020929,
+                            "dice": 0.9822788879867592,
+                            "precision": 0.9887162522665056,
+                            "recall": 0.9759248066458098,
+                            "support": 1915914,
+                            "true_positive": 1869788,
+                            "false_positive": 21339,
+                            "false_negative": 46126
+                        },
+                        "Big Rock": {
+                            "iou": 0.41732554142316947,
+                            "dice": 0.5888915837982052,
+                            "precision": 0.41732554142316947,
+                            "recall": 1.0,
+                            "support": 4856,
+                            "true_positive": 4856,
+                            "false_positive": 6780,
+                            "false_negative": 0
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            3710430,
+                            22546,
+                            20507,
+                            0
+                        ],
+                        [
+                            30238,
+                            1599464,
+                            832,
+                            6567
+                        ],
+                        [
+                            2347,
+                            43566,
+                            1869788,
+                            213
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            4856
+                        ]
+                    ],
+                    "empty_masks": 35,
+                    "images": 322,
+                    "evaluated_images": 287,
+                    "annotation_ratio": 0.3464671069790858
+                }
+            },
+            "performance": {
+                "mean_ms": 21.764652793778698,
+                "median_ms": 21.65949999471195,
+                "std_ms": 3.024947154153378,
+                "min_ms": 16.099500004202127,
+                "max_ms": 31.979700026568025,
+                "p95_ms": 26.320529959048145,
+                "p99_ms": 30.138364023878275,
+                "fps": 45.94605801778948
+            },
+            "duration_seconds": 23.17843329999596
+        },
+        "ONNX_FP32": {
+            "engine": "ONNX_FP32",
+            "test_sets": {
+                "masked-gold-min1-100agree": {
+                    "pixel_accuracy": 0.9245228624350728,
+                    "mean_iou": 0.6781475922981246,
+                    "mean_dice": 0.7518655855427159,
+                    "mean_precision": 0.735415734442603,
+                    "mean_recall": 0.8264086204303378,
+                    "labeled_pixels": 12143982,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9104260080119551,
+                            "dice": 0.9531130796940636,
+                            "precision": 0.968073940581768,
+                            "recall": 0.9386075991411481,
+                            "support": 5569761,
+                            "true_positive": 5227820,
+                            "false_positive": 172408,
+                            "false_negative": 341941
+                        },
+                        "Bedrock": {
+                            "iou": 0.8080323512058122,
+                            "dice": 0.8938251029268581,
+                            "precision": 0.8571069260560253,
+                            "recall": 0.9338300740499448,
+                            "support": 3751387,
+                            "true_positive": 3503158,
+                            "false_positive": 584031,
+                            "false_negative": 248229
+                        },
+                        "Sand": {
+                            "iou": 0.8607605510584506,
+                            "dice": 0.9251706788053163,
+                            "precision": 0.9664705848013528,
+                            "recall": 0.8872558336953787,
+                            "support": 2798912,
+                            "true_positive": 2483351,
+                            "false_positive": 86154,
+                            "false_negative": 315561
+                        },
+                        "Big Rock": {
+                            "iou": 0.1333714589162803,
+                            "dice": 0.23535348074462525,
+                            "precision": 0.1500114863312658,
+                            "recall": 0.54594097483488,
+                            "support": 23922,
+                            "true_positive": 13060,
+                            "false_positive": 74000,
+                            "false_negative": 10862
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            5227820,
+                            285136,
+                            55223,
+                            1582
+                        ],
+                        [
+                            151398,
+                            3503158,
+                            30088,
+                            66743
+                        ],
+                        [
+                            17685,
+                            292201,
+                            2483351,
+                            5675
+                        ],
+                        [
+                            3325,
+                            6694,
+                            843,
+                            13060
+                        ]
+                    ],
+                    "empty_masks": 0,
+                    "images": 322,
+                    "evaluated_images": 322,
+                    "annotation_ratio": 0.5754734773813568,
+                    "pytorch_agreement_labeled": 1.0
+                },
+                "masked-gold-min2-100agree": {
+                    "pixel_accuracy": 0.9622122766217092,
+                    "mean_iou": 0.7271743643869023,
+                    "mean_dice": 0.7796453986551931,
+                    "mean_precision": 0.7569296815257628,
+                    "mean_recall": 0.9335973973499878,
+                    "labeled_pixels": 10214455,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9578299343189506,
+                            "dice": 0.9784608126876359,
+                            "precision": 0.9818305665094696,
+                            "recall": 0.9751141105043073,
+                            "support": 5015533,
+                            "true_positive": 4890717,
+                            "false_positive": 90506,
+                            "false_negative": 124816
+                        },
+                        "Bedrock": {
+                            "iou": 0.885201307759053,
+                            "dice": 0.9391053402262867,
+                            "precision": 0.9267887185734577,
+                            "recall": 0.9517537361769861,
+                            "support": 2794434,
+                            "true_positive": 2659613,
+                            "false_positive": 210095,
+                            "false_negative": 134821
+                        },
+                        "Sand": {
+                            "iou": 0.9316078957698655,
+                            "dice": 0.9645931742255195,
+                            "precision": 0.9820444025502604,
+                            "recall": 0.9477513440024503,
+                            "support": 2396387,
+                            "true_positive": 2271179,
+                            "false_positive": 41526,
+                            "false_negative": 125208
+                        },
+                        "Big Rock": {
+                            "iou": 0.13405831969974016,
+                            "dice": 0.2364222674813306,
+                            "precision": 0.13705503846986364,
+                            "recall": 0.8597703987162079,
+                            "support": 8101,
+                            "true_positive": 6965,
+                            "false_positive": 43854,
+                            "false_negative": 1136
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            4890717,
+                            94418,
+                            30093,
+                            305
+                        ],
+                        [
+                            81429,
+                            2659613,
+                            11242,
+                            42150
+                        ],
+                        [
+                            8800,
+                            115009,
+                            2271179,
+                            1399
+                        ],
+                        [
+                            277,
+                            668,
+                            191,
+                            6965
+                        ]
+                    ],
+                    "empty_masks": 1,
+                    "images": 322,
+                    "evaluated_images": 321,
+                    "annotation_ratio": 0.4840379324018585,
+                    "pytorch_agreement_labeled": 1.0
+                },
+                "masked-gold-min3-100agree": {
+                    "pixel_accuracy": 0.9826549227407126,
+                    "mean_iou": 0.8254021943869896,
+                    "mean_dice": 0.882416771513749,
+                    "mean_precision": 0.8394107674016971,
+                    "mean_recall": 0.9853661576979188,
+                    "labeled_pixels": 7311354,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9800220175654532,
+                            "dice": 0.9899102220796964,
+                            "precision": 0.9912944511309733,
+                            "recall": 0.9885298534720951,
+                            "support": 3753483,
+                            "true_positive": 3710430,
+                            "false_positive": 32585,
+                            "false_negative": 43053
+                        },
+                        "Bedrock": {
+                            "iou": 0.9390863033572431,
+                            "dice": 0.9685863921903353,
+                            "precision": 0.96030682478614,
+                            "recall": 0.9770099706737703,
+                            "support": 1637101,
+                            "true_positive": 1599464,
+                            "false_positive": 66112,
+                            "false_negative": 37637
+                        },
+                        "Sand": {
+                            "iou": 0.9651749152020929,
+                            "dice": 0.9822788879867592,
+                            "precision": 0.9887162522665056,
+                            "recall": 0.9759248066458098,
+                            "support": 1915914,
+                            "true_positive": 1869788,
+                            "false_positive": 21339,
+                            "false_negative": 46126
+                        },
+                        "Big Rock": {
+                            "iou": 0.41732554142316947,
+                            "dice": 0.5888915837982052,
+                            "precision": 0.41732554142316947,
+                            "recall": 1.0,
+                            "support": 4856,
+                            "true_positive": 4856,
+                            "false_positive": 6780,
+                            "false_negative": 0
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            3710430,
+                            22546,
+                            20507,
+                            0
+                        ],
+                        [
+                            30238,
+                            1599464,
+                            832,
+                            6567
+                        ],
+                        [
+                            2347,
+                            43566,
+                            1869788,
+                            213
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            4856
+                        ]
+                    ],
+                    "empty_masks": 35,
+                    "images": 322,
+                    "evaluated_images": 287,
+                    "annotation_ratio": 0.3464671069790858,
+                    "pytorch_agreement_labeled": 1.0
+                }
+            },
+            "performance": {
+                "mean_ms": 19.402692857290972,
+                "median_ms": 19.4628500030376,
+                "std_ms": 1.8212545839495524,
+                "min_ms": 16.108399955555797,
+                "max_ms": 24.034900008700788,
+                "p95_ms": 22.458065050886944,
+                "p99_ms": 23.069921982241798,
+                "fps": 51.539237741643106
+            },
+            "duration_seconds": 21.309255499974824,
+            "pytorch_agreement_all_pixels": 0.9999999526124563,
+            "different_pixels": 1
+        },
+        "ONNX_TF32": {
+            "engine": "ONNX_TF32",
+            "test_sets": {
+                "masked-gold-min1-100agree": {
+                    "pixel_accuracy": 0.9245236035428906,
+                    "mean_iou": 0.678149388524377,
+                    "mean_dice": 0.7518681218408072,
+                    "mean_precision": 0.7354181350673188,
+                    "mean_recall": 0.826398643173047,
+                    "labeled_pixels": 12143982,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9104269879571786,
+                            "dice": 0.953113616690161,
+                            "precision": 0.968072756672056,
+                            "recall": 0.9386097536321576,
+                            "support": 5569761,
+                            "true_positive": 5227832,
+                            "false_positive": 172415,
+                            "false_negative": 341929
+                        },
+                        "Bedrock": {
+                            "iou": 0.8080328753296402,
+                            "dice": 0.8938254235917251,
+                            "precision": 0.8571086386073511,
+                            "recall": 0.9338287412095846,
+                            "support": 3751387,
+                            "true_positive": 3503153,
+                            "false_positive": 584022,
+                            "false_negative": 248234
+                        },
+                        "Sand": {
+                            "iou": 0.8607600991448737,
+                            "dice": 0.9251704177668497,
+                            "precision": 0.9664687432988275,
+                            "recall": 0.8872569055404386,
+                            "support": 2798912,
+                            "true_positive": 2483354,
+                            "false_positive": 86159,
+                            "false_negative": 315558
+                        },
+                        "Big Rock": {
+                            "iou": 0.13337759166581553,
+                            "dice": 0.23536302931449324,
+                            "precision": 0.15002240169104047,
+                            "recall": 0.5458991723100075,
+                            "support": 23922,
+                            "true_positive": 13059,
+                            "false_positive": 73988,
+                            "false_negative": 10863
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            5227832,
+                            285129,
+                            55219,
+                            1581
+                        ],
+                        [
+                            151406,
+                            3503153,
+                            30095,
+                            66733
+                        ],
+                        [
+                            17684,
+                            292200,
+                            2483354,
+                            5674
+                        ],
+                        [
+                            3325,
+                            6693,
+                            845,
+                            13059
+                        ]
+                    ],
+                    "empty_masks": 0,
+                    "images": 322,
+                    "evaluated_images": 322,
+                    "annotation_ratio": 0.5754734773813568,
+                    "pytorch_agreement_labeled": 0.9999900362171156
+                },
+                "masked-gold-min2-100agree": {
+                    "pixel_accuracy": 0.9622124724226598,
+                    "mean_iou": 0.7271787165766709,
+                    "mean_dice": 0.7796523301670262,
+                    "mean_precision": 0.7569342291819756,
+                    "mean_recall": 0.9335973781850779,
+                    "labeled_pixels": 10214455,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9578296004383823,
+                            "dice": 0.9784606384783562,
+                            "precision": 0.9818292050063889,
+                            "recall": 0.9751151074073284,
+                            "support": 5015533,
+                            "true_positive": 4890722,
+                            "false_positive": 90513,
+                            "false_negative": 124811
+                        },
+                        "Bedrock": {
+                            "iou": 0.885200603888531,
+                            "dice": 0.9391049441238897,
+                            "precision": 0.9267889649942991,
+                            "recall": 0.9517526626143255,
+                            "support": 2794434,
+                            "true_positive": 2659610,
+                            "false_positive": 210094,
+                            "false_negative": 134824
+                        },
+                        "Sand": {
+                            "iou": 0.9316082779033862,
+                            "dice": 0.9645933790619039,
+                            "precision": 0.9820448271806509,
+                            "recall": 0.9477513440024503,
+                            "support": 2396387,
+                            "true_positive": 2271179,
+                            "false_positive": 41525,
+                            "false_negative": 125208
+                        },
+                        "Big Rock": {
+                            "iou": 0.1340763840763841,
+                            "dice": 0.23645035900395497,
+                            "precision": 0.1370739195465638,
+                            "recall": 0.8597703987162079,
+                            "support": 8101,
+                            "true_positive": 6965,
+                            "false_positive": 43847,
+                            "false_negative": 1136
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            4890722,
+                            94416,
+                            30090,
+                            305
+                        ],
+                        [
+                            81437,
+                            2659610,
+                            11244,
+                            42143
+                        ],
+                        [
+                            8799,
+                            115010,
+                            2271179,
+                            1399
+                        ],
+                        [
+                            277,
+                            668,
+                            191,
+                            6965
+                        ]
+                    ],
+                    "empty_masks": 1,
+                    "images": 322,
+                    "evaluated_images": 321,
+                    "annotation_ratio": 0.4840379324018585,
+                    "pytorch_agreement_labeled": 0.9999929511657744
+                },
+                "masked-gold-min3-100agree": {
+                    "pixel_accuracy": 0.9826557433821423,
+                    "mean_iou": 0.825456674646969,
+                    "mean_dice": 0.8824706967921905,
+                    "mean_precision": 0.8394645218353192,
+                    "mean_recall": 0.9853669461892718,
+                    "labeled_pixels": 7311354,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9800228046677463,
+                            "dice": 0.9899106236124356,
+                            "precision": 0.9912947206210179,
+                            "recall": 0.9885303863105281,
+                            "support": 3753483,
+                            "true_positive": 3710432,
+                            "false_positive": 32584,
+                            "false_negative": 43051
+                        },
+                        "Bedrock": {
+                            "iou": 0.9390881720228086,
+                            "dice": 0.9685873861457008,
+                            "precision": 0.9603052380995266,
+                            "recall": 0.9770136356889404,
+                            "support": 1637101,
+                            "true_positive": 1599470,
+                            "false_positive": 66115,
+                            "false_negative": 37631
+                        },
+                        "Sand": {
+                            "iou": 0.9651748792489977,
+                            "dice": 0.9822788693674372,
+                            "precision": 0.9887172859724089,
+                            "recall": 0.9759237627576186,
+                            "support": 1915914,
+                            "true_positive": 1869786,
+                            "false_positive": 21337,
+                            "false_negative": 46128
+                        },
+                        "Big Rock": {
+                            "iou": 0.4175408426483233,
+                            "dice": 0.5891059080431882,
+                            "precision": 0.4175408426483233,
+                            "recall": 1.0,
+                            "support": 4856,
+                            "true_positive": 4856,
+                            "false_positive": 6774,
+                            "false_negative": 0
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            3710432,
+                            22546,
+                            20505,
+                            0
+                        ],
+                        [
+                            30238,
+                            1599470,
+                            832,
+                            6561
+                        ],
+                        [
+                            2346,
+                            43569,
+                            1869786,
+                            213
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            4856
+                        ]
+                    ],
+                    "empty_masks": 35,
+                    "images": 322,
+                    "evaluated_images": 287,
+                    "annotation_ratio": 0.3464671069790858,
+                    "pytorch_agreement_labeled": 0.9999964438871377
+                }
+            },
+            "performance": {
+                "mean_ms": 17.260563043192008,
+                "median_ms": 17.942900012712926,
+                "std_ms": 5.307986513740503,
+                "min_ms": 5.6523000239394605,
+                "max_ms": 28.537899954244494,
+                "p95_ms": 24.552179957390763,
+                "p99_ms": 26.44380295358133,
+                "fps": 57.93553764715831
+            },
+            "duration_seconds": 20.56707320001442,
+            "pytorch_agreement_all_pixels": 0.9999662126813617,
+            "different_pixels": 713
+        },
+        "ONNX_FP16": {
+            "engine": "ONNX_FP16",
+            "test_sets": {
+                "masked-gold-min1-100agree": {
+                    "pixel_accuracy": 0.9245228624350728,
+                    "mean_iou": 0.6781620344216429,
+                    "mean_dice": 0.7518942368037957,
+                    "mean_precision": 0.7354439374628345,
+                    "mean_recall": 0.8263125775105908,
+                    "labeled_pixels": 12143982,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9104122277784211,
+                            "dice": 0.9531055282629977,
+                            "precision": 0.9680446094837001,
+                            "recall": 0.9386205260872056,
+                            "support": 5569761,
+                            "true_positive": 5227892,
+                            "false_positive": 172574,
+                            "false_negative": 341869
+                        },
+                        "Bedrock": {
+                            "iou": 0.808032486082583,
+                            "dice": 0.8938251854460049,
+                            "precision": 0.857111120027951,
+                            "recall": 0.9338252758246484,
+                            "support": 3751387,
+                            "true_positive": 3503140,
+                            "false_positive": 584008,
+                            "false_negative": 248247
+                        },
+                        "Sand": {
+                            "iou": 0.8607494286929417,
+                            "dice": 0.92516425416566,
+                            "precision": 0.9664756396809427,
+                            "recall": 0.8872397560194819,
+                            "support": 2798912,
+                            "true_positive": 2483306,
+                            "false_positive": 86139,
+                            "false_negative": 315606
+                        },
+                        "Big Rock": {
+                            "iou": 0.13345399513262574,
+                            "dice": 0.23548197934052054,
+                            "precision": 0.15014438065874394,
+                            "recall": 0.5455647521110275,
+                            "support": 23922,
+                            "true_positive": 13051,
+                            "false_positive": 73872,
+                            "false_negative": 10871
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            5227892,
+                            285073,
+                            55221,
+                            1575
+                        ],
+                        [
+                            151549,
+                            3503140,
+                            30072,
+                            66626
+                        ],
+                        [
+                            17698,
+                            292237,
+                            2483306,
+                            5671
+                        ],
+                        [
+                            3327,
+                            6698,
+                            846,
+                            13051
+                        ]
+                    ],
+                    "empty_masks": 0,
+                    "images": 322,
+                    "evaluated_images": 322,
+                    "annotation_ratio": 0.5754734773813568,
+                    "pytorch_agreement_labeled": 0.999934370785464
+                },
+                "masked-gold-min2-100agree": {
+                    "pixel_accuracy": 0.9622087522045963,
+                    "mean_iou": 0.7272162097045791,
+                    "mean_dice": 0.779721508539081,
+                    "mean_precision": 0.7569789226621911,
+                    "mean_recall": 0.9335616277153401,
+                    "labeled_pixels": 10214455,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9578136582222827,
+                            "dice": 0.978452320219268,
+                            "precision": 0.9818078049659863,
+                            "recall": 0.9751196931612254,
+                            "support": 5015533,
+                            "true_positive": 4890745,
+                            "false_positive": 90622,
+                            "false_negative": 124788
+                        },
+                        "Bedrock": {
+                            "iou": 0.8851926652283978,
+                            "dice": 0.9391004766307571,
+                            "precision": 0.9267853527495392,
+                            "recall": 0.9517472948010223,
+                            "support": 2794434,
+                            "true_positive": 2659595,
+                            "false_positive": 210104,
+                            "false_negative": 134839
+                        },
+                        "Sand": {
+                            "iou": 0.9315894373589213,
+                            "dice": 0.9645832798016244,
+                            "precision": 0.9820440531682132,
+                            "recall": 0.9477325657333311,
+                            "support": 2396387,
+                            "true_positive": 2271134,
+                            "false_positive": 41526,
+                            "false_negative": 125253
+                        },
+                        "Big Rock": {
+                            "iou": 0.13426907800871477,
+                            "dice": 0.23674995750467448,
+                            "precision": 0.1372784797650259,
+                            "recall": 0.859646957165782,
+                            "support": 8101,
+                            "true_positive": 6964,
+                            "false_positive": 43765,
+                            "false_negative": 1137
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            4890745,
+                            94392,
+                            30091,
+                            305
+                        ],
+                        [
+                            81534,
+                            2659595,
+                            11244,
+                            42061
+                        ],
+                        [
+                            8810,
+                            115044,
+                            2271134,
+                            1399
+                        ],
+                        [
+                            278,
+                            668,
+                            191,
+                            6964
+                        ]
+                    ],
+                    "empty_masks": 1,
+                    "images": 322,
+                    "evaluated_images": 321,
+                    "annotation_ratio": 0.4840379324018585,
+                    "pytorch_agreement_labeled": 0.9999525182694524
+                },
+                "masked-gold-min3-100agree": {
+                    "pixel_accuracy": 0.9826545124199977,
+                    "mean_iou": 0.8256596514687168,
+                    "mean_dice": 0.8826744608015882,
+                    "mean_precision": 0.8396679545844391,
+                    "mean_recall": 0.9853664662235565,
+                    "labeled_pixels": 7311354,
+                    "per_class": {
+                        "Soil": {
+                            "iou": 0.9800175960313581,
+                            "dice": 0.9899079664702507,
+                            "precision": 0.99129099893562,
+                            "recall": 0.9885287877952291,
+                            "support": 3753483,
+                            "true_positive": 3710426,
+                            "false_positive": 32598,
+                            "false_negative": 43057
+                        },
+                        "Bedrock": {
+                            "iou": 0.9390886726983437,
+                            "dice": 0.9685876524579482,
+                            "precision": 0.9602975000795503,
+                            "recall": 0.977022187391004,
+                            "support": 1637101,
+                            "true_positive": 1599484,
+                            "false_positive": 66129,
+                            "false_negative": 37617
+                        },
+                        "Sand": {
+                            "iou": 0.9651641110746907,
+                            "dice": 0.9822732927346925,
+                            "precision": 0.9887150932521112,
+                            "recall": 0.9759148897079931,
+                            "support": 1915914,
+                            "true_positive": 1869769,
+                            "false_positive": 21341,
+                            "false_negative": 46145
+                        },
+                        "Big Rock": {
+                            "iou": 0.4183682260704747,
+                            "dice": 0.589928931543461,
+                            "precision": 0.4183682260704747,
+                            "recall": 1.0,
+                            "support": 4856,
+                            "true_positive": 4856,
+                            "false_positive": 6751,
+                            "false_negative": 0
+                        }
+                    },
+                    "confusion_matrix": [
+                        [
+                            3710426,
+                            22549,
+                            20508,
+                            0
+                        ],
+                        [
+                            30246,
+                            1599484,
+                            833,
+                            6538
+                        ],
+                        [
+                            2352,
+                            43580,
+                            1869769,
+                            213
+                        ],
+                        [
+                            0,
+                            0,
+                            0,
+                            4856
+                        ]
+                    ],
+                    "empty_masks": 35,
+                    "images": 322,
+                    "evaluated_images": 287,
+                    "annotation_ratio": 0.3464671069790858,
+                    "pytorch_agreement_labeled": 0.9999816723414021
+                }
+            },
+            "performance": {
+                "mean_ms": 16.45578633377803,
+                "median_ms": 16.291300009470433,
+                "std_ms": 5.589389387757199,
+                "min_ms": 6.2414000276476145,
+                "max_ms": 33.23629999067634,
+                "p95_ms": 25.608744969940744,
+                "p99_ms": 28.636262001236904,
+                "fps": 60.76889792542739
+            },
+            "duration_seconds": 19.15725480002584,
+            "pytorch_agreement_all_pixels": 0.9997571388386791,
+            "different_pixels": 5125
+        }
+    },
+    "elapsed_seconds": 98.17732650000835
+}

@@ -1,0 +1,57 @@
+{
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "onnxruntime": "1.22.0",
+    "cuda": "12.8",
+    "image_size": 256,
+    "batch_size": 1,
+    "seed": 42,
+    "warmup_runs": 20,
+    "benchmark_runs": 100,
+    "fp32_size_mb": 93.21793270111084,
+    "fp16_size_mb": 46.64233589172363,
+    "size_reduction_percent": 49.96420265907934,
+    "validation": {
+        "images": 20,
+        "total_pixels": 1310720,
+        "different_pixels": 504,
+        "mean_absolute_error": 0.003964604157954454,
+        "max_absolute_error": 0.22643661499023438,
+        "mean_mask_agreement": 99.9615478515625,
+        "minimum_mask_agreement": 99.652099609375,
+        "class_agreement_percent": {
+            "Soil": 99.90010480076705,
+            "Bedrock": 99.98556315254551,
+            "Sand": 99.9406488372333,
+            "Big Rock": 99.85120708254287
+        }
+    },
+    "benchmarks": [
+        {
+            "engine": "ONNX CUDA FP32",
+            "mean_ms": 17.937797001213767,
+            "median_ms": 17.89285000995733,
+            "min_ms": 16.60269999410957,
+            "max_ms": 19.602200016379356,
+            "p95_ms": 19.096214944147505,
+            "fps": 55.748205865655336
+        },
+        {
+            "engine": "ONNX CUDA TF32",
+            "mean_ms": 6.100495001883246,
+            "median_ms": 5.742300010751933,
+            "min_ms": 5.062100011855364,
+            "max_ms": 12.415500008501112,
+            "p95_ms": 7.738115018582902,
+            "fps": 163.92112438274208
+        },
+        {
+            "engine": "ONNX CUDA FP16",
+            "mean_ms": 5.3356649982742965,
+            "median_ms": 5.249299982097,
+            "min_ms": 4.475300025660545,
+            "max_ms": 7.193400000687689,
+            "p95_ms": 6.235890006064437,
+            "fps": 187.41806322612607
+        }
+    ]
+}

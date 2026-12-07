@@ -1,0 +1,45 @@
+
+# ============================================================
+# MARS TERRAIN AI
+# Python 3.12.1
+# ============================================================
+
+# PyTorch - CUDA 12.8
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+
+# Deep Learning
+segmentation-models-pytorch==0.6.0
+timm==1.0.31
+
+# Computer Vision
+opencv-python-headless==5.1.0.95
+albumentations==2.0.8
+Pillow==13.0.0
+scikit-image==0.26.0
+
+# Scientific Computing
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+
+# ONNX Deployment and Optimization
+onnx==1.23.2
+onnxruntime-gpu==1.22.0
+onnxconverter-common==1.16.0
+onnxscript==0.7.2
+
+# Data Visualization
+matplotlib==3.11.2
+plotly==7.2.0
+
+# Web Application
+streamlit==1.68.0
+
+# Utilities
+tqdm==4.70.1
+PyYAML==6.0.4
+psutil==7.2.2
