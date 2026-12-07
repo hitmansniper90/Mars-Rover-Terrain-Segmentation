@@ -26,6 +26,10 @@ flowchart TD
 | 3 | Big Rock |
 | 255 | Unlabeled (ignored during training and evaluation) |
 
+## Application Dashboard
+
+![Mars Terrain AI Dashboard](docs/images/dashboard.png)
+
 ## Dataset and training
 
 - Dataset: AI4Mars, MSL Navcam, merged 0.6 dataset.
